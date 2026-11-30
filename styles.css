@@ -1459,13 +1459,18 @@ a.press-bar:hover .press-chevron {
 }
 
 .tour-soon {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 2.75rem;
+  padding: 1.15rem 0 0.15rem;
+  border-top: 1px solid var(--line);
+}
+
+.tour-soon-head {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0.55rem 0.9rem;
-  margin-top: 2.75rem;
-  padding: 1.15rem 0 0.15rem;
-  border-top: 1px solid var(--line);
 }
 
 .tour-soon-year {
@@ -1478,10 +1483,28 @@ a.press-bar:hover .press-chevron {
   color: var(--ink-soft);
 }
 
+.tour-soon-year--flash {
+  color: var(--ink);
+  animation: roles-flash 1.4s ease-in-out infinite;
+}
+
 .tour-soon-label {
   font-size: 0.95rem;
   color: var(--ink-muted);
   letter-spacing: 0.02em;
+}
+
+.tour-soon-copy {
+  margin: 0;
+  max-width: 38rem;
+  font-size: clamp(1rem, 1.6vw, 1.12rem);
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.tour-soon-stay {
+  display: block;
+  margin-top: 0.45rem;
 }
 
 @media (max-width: 640px) {
@@ -1510,7 +1533,7 @@ a.press-bar:hover .press-chevron {
     gap: 0.55rem;
   }
 
-  .tour-soon {
+  .tour-soon-head {
     flex-direction: column;
     gap: 0.25rem;
   }
@@ -1642,7 +1665,8 @@ a.press-bar:hover .press-chevron {
     opacity: 0;
   }
 
-  .hero-roles-item--bright {
+  .hero-roles-item--bright,
+  .tour-soon-year--flash {
     animation: none;
     opacity: 1;
   }
