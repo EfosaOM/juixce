@@ -11,12 +11,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="site-bg" aria-hidden="true">
+      <img class="site-bg-img" src="assets/hero-bg.jpg" alt="" />
+      <div class="site-bg-wash"></div>
+      <div class="site-bg-wash-deep"></div>
+    </div>
     <div class="grain" aria-hidden="true"></div>
 
     <header class="site-header">
@@ -29,25 +34,17 @@
       <nav class="nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#work">Work</a>
+        <a href="#artists">Collaborations</a>
+        <a href="#journey">Journey</a>
         <a href="#press">Press</a>
+        <a href="awards.html">Awards</a>
+        <a href="#tour">Tour</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero" aria-label="Introduction">
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-wash"></div>
-          <div class="hero-orb hero-orb--a"></div>
-          <div class="hero-orb hero-orb--b"></div>
-          <div class="hero-wave"></div>
-        </div>
-        <figure class="hero-portrait reveal delay-1">
-          <img
-            src="assets/hero-cover.jpg"
-            alt="Album artwork featured with Juice"
-          />
-        </figure>
         <div class="hero-roles reveal" aria-label="Roles">
           <div class="hero-roles-viewport" id="roles-viewport">
             <div class="hero-roles-track" id="roles-track"></div>
@@ -140,18 +137,6 @@
                 </svg>
               </a>
               <a
-                href="https://www.threads.com/@juic.ez"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Threads"
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.5 12.07 1.5 5.85 5.9 1.5 12.07 1.5c3.1 0 5.57 1.02 7.34 3.03 1.52 1.73 2.29 4.05 2.29 6.9 0 2.63-.66 4.82-1.96 6.5-1.32 1.72-3.24 2.65-5.7 2.78v-2.35c1.76-.12 3.12-.77 4.04-1.95.93-1.19 1.4-2.85 1.4-4.98 0-2.3-.58-4.12-1.73-5.42C16.55 4.2 14.67 3.55 12.07 3.55c-4.9 0-8.07 3.12-8.07 8.52 0 2.8.64 5.05 1.9 6.7 1.28 1.66 3.3 2.53 5.99 2.58H12.19V24zm.35-8.2c-1.98 0-3.45-.5-4.37-1.48-.9-.96-1.36-2.3-1.36-3.98 0-1.72.47-3.08 1.4-4.04.94-.96 2.24-1.45 3.88-1.45 1.22 0 2.24.3 3.05.9.8.6 1.32 1.45 1.55 2.55h-2.3c-.16-.52-.45-.93-.87-1.23-.42-.3-.95-.45-1.58-.45-1.02 0-1.8.3-2.34.9-.54.6-.81 1.45-.81 2.55 0 1.12.28 1.97.84 2.55.56.58 1.36.87 2.4.87.55 0 1.06-.1 1.52-.3.47-.2.86-.5 1.17-.88l1.72 1.42c-.55.72-1.26 1.27-2.13 1.65-.87.38-1.85.57-2.94.57z"
-                  />
-                </svg>
-              </a>
-              <a
                 class="hero-social-songstats"
                 href="https://songstats.com/artist/okmb3cfh/juixce"
                 target="_blank"
@@ -173,83 +158,84 @@
       <section id="about" class="section about">
         <div class="section-inner">
           <p class="eyebrow reveal">About</p>
-          <h2 class="section-title reveal delay-1">
-            A creative anchor for artists finding their sound.
-          </h2>
-          <p class="section-copy reveal delay-2">
-            At the core, Juice is a music producer who often wears many hats:
+          <p class="section-copy reveal delay-1">
+            At the core, Juixce is a music producer who leads in many spheres:
             creative direction and songwriting through final production, sound
-            design, and live performance arrangements. The work starts in
-            Lagos, where keys and click tracks for local artists became a
-            full-time craft with records now streaming in the millions, then
-            widened on U.S. tours as supporting creative director.
+            design, and live performance arrangements.
+          </p>
+          <p class="section-copy reveal delay-2">
+            Beyond production, Juice is committed to developing the next
+            generation of music and creative professionals.
           </p>
         </div>
       </section>
 
       <section id="work" class="section work">
         <div class="section-inner">
-          <p class="eyebrow reveal">Selected works</p>
-          <h2 class="section-title reveal delay-1">
-            Records, rooms, and the road.
-          </h2>
-          <ul class="work-list">
-            <li class="work-item reveal">
+          <p class="eyebrow reveal">Recent Projects</p>
+          <ul class="press-list">
+            <li class="press-item reveal">
               <a
-                class="work-tile"
+                class="press-bar"
                 href="https://open.spotify.com/track/6PaDuV64iFg4PPUWmc6yc7"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span class="work-cover">
+                <span class="press-logo">
                   <img
                     src="assets/work-time-of-our-lives.jpg"
                     alt=""
                     loading="lazy"
                   />
                 </span>
-                <span class="work-body">
-                  <span class="work-meta">Producer · 2026</span>
-                  <span class="work-name">Time Of Our Lives</span>
-                  <span class="work-artist">Boj · Ajebutter22</span>
+                <span class="press-copy">
+                  <span class="press-outlet"
+                    >Producer · 2026 · Boj · Ajebutter22</span
+                  >
+                  <span class="press-title">Time Of Our Lives</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
                 </span>
               </a>
             </li>
-            <li class="work-item reveal delay-1">
+            <li class="press-item reveal delay-1">
               <a
-                class="work-tile"
+                class="press-bar"
                 href="https://audiomack.com/iampriesst/song/go-down-2807033"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span class="work-cover">
+                <span class="press-logo">
                   <img
                     src="assets/work-go-down.jpg"
                     alt=""
                     loading="lazy"
                   />
                 </span>
-                <span class="work-body">
-                  <span class="work-meta">Producer · Kurima</span>
-                  <span class="work-name">Go Down &amp; more</span>
-                  <span class="work-artist"
-                    >Priesst, three songs on the EP</span
+                <span class="press-copy">
+                  <span class="press-outlet"
+                    >Producer · Kurima · Priesst</span
                   >
+                  <span class="press-title">Go Down &amp; more</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
                 </span>
               </a>
             </li>
-            <li class="work-item reveal delay-2">
-              <div class="work-tile work-tile--static">
-                <span class="work-cover">
+            <li class="press-item reveal delay-2">
+              <div class="press-bar press-bar--static">
+                <span class="press-logo">
                   <img src="assets/work-live.jpg" alt="" loading="lazy" />
                 </span>
-                <span class="work-body">
-                  <span class="work-meta">Live · Tour</span>
-                  <span class="work-name">On-the-road production</span>
-                  <span class="work-artist"
-                    >Live arrangements and creative direction, including Falz
-                    Europe tour prep from Atlanta</span
-                  >
+                <span class="press-copy">
+                  <span class="press-outlet">Live · Tour · Falz</span>
+                  <span class="press-title">On-the-road production</span>
                 </span>
               </div>
             </li>
@@ -257,12 +243,291 @@
         </div>
       </section>
 
+      <section id="artists" class="section artists">
+        <div class="section-inner">
+          <div class="artists-head">
+            <div>
+              <p class="eyebrow reveal">Collaborated with</p>
+            </div>
+            <div class="artists-controls reveal delay-2">
+              <button
+                type="button"
+                class="artists-nav"
+                id="artists-prev"
+                aria-label="Previous artists"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M15.4 4.6 8 12l7.4 7.4 1.4-1.4L10.8 12l6-6z"
+                  />
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="artists-nav"
+                id="artists-next"
+                aria-label="Next artists"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m8.6 4.6 7.4 7.4-7.4 7.4-1.4-1.4 6-6-6-6z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="artists-carousel reveal delay-2">
+            <div
+              class="artists-viewport"
+              id="artists-viewport"
+              tabindex="0"
+              role="region"
+              aria-label="Artist collaborators carousel"
+            >
+              <ul class="artists-track" id="artists-track">
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="2s187JqHC9kipPLBLWXubl"
+                    href="https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/falz.jpg"
+                        alt="FalztheBahdGuy"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">FalztheBahdGuy</span>
+                      <span class="artist-role"
+                        >Artist · Rapper</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="2iWK4awJAvQtgg1cUHaU9J"
+                    href="https://open.spotify.com/artist/2iWK4awJAvQtgg1cUHaU9J"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/tybello.jpg"
+                        alt="TY Bello"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">TY Bello</span>
+                      <span class="artist-role"
+                        >Singer · Philanthropist</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="4qYpTEJThZ8FC8KzyFrSWW"
+                    href="https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/boj.jpg"
+                        alt="BOJ"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">BOJ</span>
+                      <span class="artist-role"
+                        >Artist · Alté Pioneer</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="36gl2NBJNRaQakdS4fTKGW"
+                    href="https://open.spotify.com/artist/36gl2NBJNRaQakdS4fTKGW"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/ajebutter.jpg"
+                        alt="Ajebutter"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">Ajebutter</span>
+                      <span class="artist-role">Artist · Rapper</span>
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="4Z3LLYwCpB9OKKaSttnapP"
+                    href="https://open.spotify.com/artist/4Z3LLYwCpB9OKKaSttnapP"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/priesst.jpg"
+                        alt="Priesst"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">Priesst</span>
+                      <span class="artist-role">Artist</span>
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="1qtIAJW16IZzYa9qZKlBCw"
+                    href="https://open.spotify.com/artist/1qtIAJW16IZzYa9qZKlBCw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/chilleaux.jpg"
+                        alt="Chilleaux"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">Chilleaux</span>
+                      <span class="artist-role">Alté Artist</span>
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="7rNvqrkw7Ly4tDjiSoEeNK"
+                    href="https://open.spotify.com/artist/7rNvqrkw7Ly4tDjiSoEeNK"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/jray.jpg"
+                        alt="J'ray"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">J'ray</span>
+                      <span class="artist-role"
+                        >Afrobeats Artist</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="4tfnQIRNHLgZmdThaIkByc"
+                    href="https://open.spotify.com/artist/4tfnQIRNHLgZmdThaIkByc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/tystrings.jpg"
+                        alt="TY Strings"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">TY Strings</span>
+                      <span class="artist-role"
+                        >Artist · Instrumentalist</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="7fJd7w897ouOZzDc6e3oyU"
+                    href="https://open.spotify.com/artist/7fJd7w897ouOZzDc6e3oyU"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/sunmisola.jpg"
+                        alt="Sunmisola Agbebi"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">Sunmisola Agbebi</span>
+                      <span class="artist-role"
+                        >Artist</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="artist-card"
+                    data-spotify-id="4ouEwOfx8SDXXkTdQCPnOz"
+                    href="https://open.spotify.com/artist/4ouEwOfx8SDXXkTdQCPnOz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="artist-photo">
+                      <img
+                        src="assets/artists/peterson.jpg"
+                        alt="Peterson Okopi"
+                        loading="lazy"
+                      />
+                    </span>
+                    <span class="artist-body">
+                      <span class="artist-name">Peterson Okopi</span>
+                      <span class="artist-role"
+                        >Artist</span
+                      >
+                      <span class="artist-streams">Loading listeners…</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="journey" class="section path">
         <div class="section-inner">
           <p class="eyebrow reveal">Journey so far</p>
-          <h2 class="section-title reveal delay-1">
-            Built in rooms that demand the music.
-          </h2>
           <ol class="path-list">
             <li class="path-item reveal">
               <span class="path-year">2025</span>
@@ -326,43 +591,161 @@
       <section id="press" class="section press">
         <div class="section-inner">
           <p class="eyebrow reveal">Press</p>
-          <h2 class="section-title reveal delay-1">In his words.</h2>
           <ul class="press-list">
             <li class="press-item reveal">
               <a
-                class="press-tile"
-                href="https://musicuntamed.com/juice-what-its-like-to-produce-music-while-touring/"
+                class="press-bar"
+                href="https://albumtalks.com/music-producer-and-executive-chukwudi-juice-charles-becomes-forbes-latest-member-spreading-his-tentacles-to-support-emerging-creatives/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span class="press-cover">
-                  <img
-                    src="assets/press-music-untamed.png"
-                    alt=""
-                    loading="lazy"
-                  />
+                <span class="press-logo">
+                  <img src="assets/press/albumtalks.svg" alt="" />
                 </span>
-                <span class="press-body">
-                  <span class="press-outlet">Music Untamed</span>
+                <span class="press-copy">
+                  <span class="press-outlet">Album Talks</span>
                   <span class="press-title"
-                    >What it’s like to produce music while touring</span
+                    >Juice joins Forbes BLK to support emerging creatives</span
                   >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
                 </span>
               </a>
             </li>
             <li class="press-item reveal delay-1">
               <a
-                class="press-tile"
+                class="press-bar"
+                href="https://canvasrebel.com/meet-charles-ezeani/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/press/canvasrebel.svg" alt="" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">CanvasRebel</span>
+                  <span class="press-title">Meet Charles Ezeani</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-2">
+              <a
+                class="press-bar"
+                href="https://allure.vanguardngr.com/2026/03/austin-to-the-world-juice-at-the-sxsw-2026/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/press/vanguard.svg" alt="" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Vanguard Allure</span>
+                  <span class="press-title"
+                    >Austin to the world: Juice at SXSW 2026</span
+                  >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-3">
+              <a
+                class="press-bar"
                 href="https://mpg.org.uk/chukwudi-charles-ezeani-full-member/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span class="press-cover">
-                  <img src="assets/press-mpg.png" alt="" loading="lazy" />
+                <span class="press-logo">
+                  <img src="assets/press/mpg.svg" alt="" />
                 </span>
-                <span class="press-body">
+                <span class="press-copy">
                   <span class="press-outlet">Music Producers Guild</span>
                   <span class="press-title">Full Member interview</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal">
+              <a
+                class="press-bar"
+                href="https://albumtalks.com/juice-completes-the-72-hour-run-featuring-as-assistant-producer-on-the-hitsounds-guinness-world-record-attempt/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/press/albumtalks.svg" alt="" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Album Talks</span>
+                  <span class="press-title"
+                    >Juice on HitSound’s 72-hour Guinness World Record run</span
+                  >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-1">
+              <a
+                class="press-bar"
+                href="https://www.vanguardngr.com/2023/12/juice-and-vibe6-redefine-greatness-clinch-victory-at-trophy-extra-special-band-season-3/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/press/vanguard.svg" alt="" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Vanguard</span>
+                  <span class="press-title"
+                    >Juice and Vibe6 win Trophy Extra Special Band Season 3</span
+                  >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-2">
+              <a
+                class="press-bar"
+                href="https://lifestyle.thecable.ng/beatz-to-banger-brings-industry-leaders-together-to-discover-the-next-generation-of-music-producers/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/press/cable.svg" alt="" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">TheCable Lifestyle</span>
+                  <span class="press-title"
+                    >Beatz to Banger brings industry leaders together</span
+                  >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
                 </span>
               </a>
             </li>
@@ -370,13 +753,138 @@
         </div>
       </section>
 
+      <section id="tour" class="section tour">
+        <div class="section-inner">
+          <p class="eyebrow reveal">Tour</p>
+
+          <div class="tour-block reveal">
+            <p class="tour-year">2026</p>
+            <ol class="tour-route" aria-label="2026 tour cities">
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="houston"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-houston"
+                >
+                  <span class="tour-code">HOU</span>
+                  <span class="tour-city">Houston</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="atlanta"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-atlanta"
+                >
+                  <span class="tour-code">ATL</span>
+                  <span class="tour-city">Atlanta</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="la"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-la"
+                >
+                  <span class="tour-code">LAX</span>
+                  <span class="tour-city">Los Angeles</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="dallas"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-dallas"
+                >
+                  <span class="tour-code">DAL</span>
+                  <span class="tour-city">Dallas</span>
+                </button>
+              </li>
+            </ol>
+
+            <div class="tour-galleries">
+              <div
+                class="tour-gallery"
+                id="tour-gallery-houston"
+                data-city="houston"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Houston tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-atlanta"
+                data-city="atlanta"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Atlanta tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-la"
+                data-city="la"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Los Angeles tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-dallas"
+                data-city="dallas"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Dallas tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-soon reveal delay-2">
+            <span class="tour-soon-year">2027</span>
+            <span class="tour-soon-label">Tour coming soon</span>
+          </div>
+        </div>
+      </section>
+
       <section id="contact" class="section contact">
         <div class="section-inner contact-inner">
           <p class="eyebrow reveal">Contact</p>
-          <h2 class="section-title reveal delay-1">
-            Ready when the idea is.
-          </h2>
-          <p class="section-copy reveal delay-2">
+          <p class="section-copy reveal delay-1">
             For production, creative direction, and live arrangements,
             reach out. #ProducedByJuice
           </p>
