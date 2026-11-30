@@ -3,6 +3,46 @@ if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
 }
 
+(function initMobileNav() {
+  const toggle = document.getElementById("nav-toggle");
+  const nav = document.getElementById("site-nav");
+  const backdrop = document.getElementById("nav-backdrop");
+  if (!toggle || !nav || !backdrop) return;
+
+  function setOpen(open) {
+    document.body.classList.toggle("nav-open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    backdrop.hidden = !open;
+  }
+
+  function close() {
+    setOpen(false);
+  }
+
+  toggle.addEventListener("click", () => {
+    setOpen(!document.body.classList.contains("nav-open"));
+  });
+
+  backdrop.addEventListener("click", close);
+
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      // Close after the browser accepts the navigation/hash change.
+      window.setTimeout(close, 0);
+    });
+  });
+
+  window.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") close();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.matchMedia("(min-width: 901px)").matches) close();
+  });
+})();
+
+
 const hero = document.querySelector(".hero");
 const revealEls = Array.from(document.querySelectorAll(".reveal"));
 

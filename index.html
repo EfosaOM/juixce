@@ -31,17 +31,30 @@
           ><span class="logo-tail">CE</span>
         </span>
       </a>
-      <nav class="nav" aria-label="Primary">
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open menu"
+      >
+        <span class="nav-toggle-lines" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="#top">Home</a>
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#artists">Collaborations</a>
-        <a href="#journey">Journey</a>
-        <a href="#press">Press</a>
-        <a href="awards.html">Awards</a>
         <a href="#tour">Tour</a>
+        <a href="#press">Press</a>
+        <a href="recognition.html">Recognition</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
 
     <main id="top">
       <section class="hero" aria-label="Introduction">
@@ -177,6 +190,134 @@
             <li class="press-item reveal">
               <a
                 class="press-bar"
+                href="https://www.youtube.com/watch?v=vCpaqzCz_jc"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img
+                    src="assets/artists/falz.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Producer · Live tour</span>
+                  <span class="press-title"
+                    >How Many · Chop The Life · Who Go Pay</span
+                  >
+                  <span class="press-artists">Falz</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-1">
+              <a
+                class="press-bar"
+                href="https://open.spotify.com/track/0CizPUt2zYGiJa9FozsKAp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img
+                    src="assets/work-go-down.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <span class="press-copy">
+                                    <span class="press-outlet">Producer</span>
+                  <span class="press-title">Go Down</span>
+                  <span class="press-artists">Priesst</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-2">
+              <a
+                class="press-bar"
+                href="https://open.spotify.com/track/2Oeeu7lU83qIScTAKXRUQS"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img src="assets/work-welp.jpg" alt="" loading="lazy" />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Producer</span>
+                  <span class="press-title">WELP</span>
+                  <span class="press-artists">Priesst</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-3">
+              <a
+                class="press-bar"
+                href="https://open.spotify.com/track/64UiosMb9n5OQCdQcOtdmp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img
+                    src="assets/work-melanin.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Artist · Producer</span>
+                  <span class="press-title">Melanin</span>
+                  <span class="press-artists">Juixce</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-4">
+              <a
+                class="press-bar"
+                href="https://open.spotify.com/track/2Zdv0HPHSy8HgkdrL9trDG"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-logo">
+                  <img
+                    src="assets/work-trabaye.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Artist · Producer</span>
+                  <span class="press-title">Trabaye</span>
+                  <span class="press-artists">Juixce · Millian</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+            <li class="press-item reveal delay-5">
+              <a
+                class="press-bar"
                 href="https://open.spotify.com/track/6PaDuV64iFg4PPUWmc6yc7"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -189,10 +330,9 @@
                   />
                 </span>
                 <span class="press-copy">
-                  <span class="press-outlet"
-                    >Producer · 2026 · Boj · Ajebutter22</span
-                  >
+                  <span class="press-outlet">Producer</span>
                   <span class="press-title">Time Of Our Lives</span>
+                  <span class="press-artists">Boj · Ajebutter22</span>
                 </span>
                 <span class="press-chevron" aria-hidden="true">
                   <svg viewBox="0 0 24 24">
@@ -201,25 +341,22 @@
                 </span>
               </a>
             </li>
-            <li class="press-item reveal delay-1">
+            <li class="press-item reveal delay-5">
               <a
                 class="press-bar"
-                href="https://audiomack.com/iampriesst/song/go-down-2807033"
+                href="https://open.spotify.com/artist/6riVbKFX4eNsWAIV6F4gg1"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <span class="press-logo">
                   <img
-                    src="assets/work-go-down.jpg"
+                    src="assets/work-melanin.jpg"
                     alt=""
                     loading="lazy"
                   />
                 </span>
                 <span class="press-copy">
-                  <span class="press-outlet"
-                    >Producer · Kurima · Priesst</span
-                  >
-                  <span class="press-title">Go Down &amp; more</span>
+                  <span class="press-title">More...</span>
                 </span>
                 <span class="press-chevron" aria-hidden="true">
                   <svg viewBox="0 0 24 24">
@@ -227,17 +364,6 @@
                   </svg>
                 </span>
               </a>
-            </li>
-            <li class="press-item reveal delay-2">
-              <div class="press-bar press-bar--static">
-                <span class="press-logo">
-                  <img src="assets/work-live.jpg" alt="" loading="lazy" />
-                </span>
-                <span class="press-copy">
-                  <span class="press-outlet">Live · Tour · Falz</span>
-                  <span class="press-title">On-the-road production</span>
-                </span>
-              </div>
             </li>
           </ul>
         </div>
@@ -525,66 +651,131 @@
         </div>
       </section>
 
-      <section id="journey" class="section path">
+      <section id="tour" class="section tour">
         <div class="section-inner">
-          <p class="eyebrow reveal">Journey so far</p>
-          <ol class="path-list">
-            <li class="path-item reveal">
-              <span class="path-year">2025</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Full Member</span>
-                <span class="path-org">The Music Producers Guild</span>
-              </div>
-            </li>
-            <li class="path-item reveal delay-1">
-              <span class="path-year">2023</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Performance Director</span>
-                <span class="path-org">Jonzing World Record Label</span>
-              </div>
-            </li>
-            <li class="path-item reveal delay-2">
-              <span class="path-year">2022</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Winner</span>
-                <span class="path-org"
-                  >Trophy Extra Special Band Season 3, producer &amp;
-                  keyboardist</span
+          <p class="eyebrow reveal">Tour</p>
+
+          <div class="tour-block reveal">
+            <p class="tour-year">2026</p>
+            <ol class="tour-route" aria-label="2026 tour cities">
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="houston"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-houston"
                 >
-              </div>
-            </li>
-            <li class="path-item reveal delay-3">
-              <span class="path-year">2022</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Convener</span>
-                <span class="path-org"
-                  >Music Producer and Artiste Bootcamp</span
+                  <span class="tour-code">HOU</span>
+                  <span class="tour-city">Houston</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="atlanta"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-atlanta"
                 >
-              </div>
-            </li>
-            <li class="path-item reveal delay-4">
-              <span class="path-year">2020</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Lead Producer</span>
-                <span class="path-org"
-                  >EG Groups, live recordings worldwide</span
+                  <span class="tour-code">ATL</span>
+                  <span class="tour-city">Atlanta</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="la"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-la"
                 >
+                  <span class="tour-code">LAX</span>
+                  <span class="tour-city">Los Angeles</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="tour-stop"
+                  data-city="dallas"
+                  aria-expanded="false"
+                  aria-controls="tour-gallery-dallas"
+                >
+                  <span class="tour-code">DAL</span>
+                  <span class="tour-city">Dallas</span>
+                </button>
+              </li>
+            </ol>
+
+            <div class="tour-galleries">
+              <div
+                class="tour-gallery"
+                id="tour-gallery-houston"
+                data-city="houston"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Houston tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
               </div>
-            </li>
-            <li class="path-item reveal delay-5">
-              <span class="path-year">2020</span>
-              <span class="path-node" aria-hidden="true"></span>
-              <div class="path-content">
-                <span class="path-role">Music Director</span>
-                <span class="path-org">The Covenant Nation, Lagos</span>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-atlanta"
+                data-city="atlanta"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Atlanta tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
               </div>
-            </li>
-          </ol>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-la"
+                data-city="la"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Los Angeles tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+              <div
+                class="tour-gallery"
+                id="tour-gallery-dallas"
+                data-city="dallas"
+                hidden
+              >
+                <ul class="tour-grid" aria-label="Dallas tour photos">
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tour-soon reveal delay-2">
+            <span class="tour-soon-year">2027</span>
+            <span class="tour-soon-label">Tour coming soon</span>
+          </div>
         </div>
       </section>
 
@@ -750,134 +941,6 @@
               </a>
             </li>
           </ul>
-        </div>
-      </section>
-
-      <section id="tour" class="section tour">
-        <div class="section-inner">
-          <p class="eyebrow reveal">Tour</p>
-
-          <div class="tour-block reveal">
-            <p class="tour-year">2026</p>
-            <ol class="tour-route" aria-label="2026 tour cities">
-              <li>
-                <button
-                  type="button"
-                  class="tour-stop"
-                  data-city="houston"
-                  aria-expanded="false"
-                  aria-controls="tour-gallery-houston"
-                >
-                  <span class="tour-code">HOU</span>
-                  <span class="tour-city">Houston</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="tour-stop"
-                  data-city="atlanta"
-                  aria-expanded="false"
-                  aria-controls="tour-gallery-atlanta"
-                >
-                  <span class="tour-code">ATL</span>
-                  <span class="tour-city">Atlanta</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="tour-stop"
-                  data-city="la"
-                  aria-expanded="false"
-                  aria-controls="tour-gallery-la"
-                >
-                  <span class="tour-code">LAX</span>
-                  <span class="tour-city">Los Angeles</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  class="tour-stop"
-                  data-city="dallas"
-                  aria-expanded="false"
-                  aria-controls="tour-gallery-dallas"
-                >
-                  <span class="tour-code">DAL</span>
-                  <span class="tour-city">Dallas</span>
-                </button>
-              </li>
-            </ol>
-
-            <div class="tour-galleries">
-              <div
-                class="tour-gallery"
-                id="tour-gallery-houston"
-                data-city="houston"
-                hidden
-              >
-                <ul class="tour-grid" aria-label="Houston tour photos">
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                </ul>
-              </div>
-              <div
-                class="tour-gallery"
-                id="tour-gallery-atlanta"
-                data-city="atlanta"
-                hidden
-              >
-                <ul class="tour-grid" aria-label="Atlanta tour photos">
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                </ul>
-              </div>
-              <div
-                class="tour-gallery"
-                id="tour-gallery-la"
-                data-city="la"
-                hidden
-              >
-                <ul class="tour-grid" aria-label="Los Angeles tour photos">
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                </ul>
-              </div>
-              <div
-                class="tour-gallery"
-                id="tour-gallery-dallas"
-                data-city="dallas"
-                hidden
-              >
-                <ul class="tour-grid" aria-label="Dallas tour photos">
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                  <li class="tour-shot tour-shot--ph" aria-hidden="true"></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div class="tour-soon reveal delay-2">
-            <span class="tour-soon-year">2027</span>
-            <span class="tour-soon-label">Tour coming soon</span>
-          </div>
         </div>
       </section>
 

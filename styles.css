@@ -252,6 +252,48 @@ ol {
   }
 }
 
+.nav-toggle {
+  display: none;
+  position: relative;
+  z-index: 60;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 1px solid rgba(242, 240, 236, 0.18);
+  border-radius: 0.45rem;
+  background: rgba(20, 22, 26, 0.55);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.nav-toggle-lines {
+  display: grid;
+  gap: 0.28rem;
+  justify-items: center;
+}
+
+.nav-toggle-lines span {
+  display: block;
+  width: 1.1rem;
+  height: 1.5px;
+  background: currentColor;
+  transition:
+    transform 0.3s var(--ease),
+    opacity 0.3s var(--ease);
+}
+
+body.nav-open .nav-toggle-lines span:nth-child(1) {
+  transform: translateY(0.34rem) rotate(45deg);
+}
+
+body.nav-open .nav-toggle-lines span:nth-child(2) {
+  opacity: 0;
+}
+
+body.nav-open .nav-toggle-lines span:nth-child(3) {
+  transform: translateY(-0.34rem) rotate(-45deg);
+}
+
 .nav {
   display: flex;
   gap: 1.25rem;
@@ -265,13 +307,84 @@ ol {
   transition: color 0.25s var(--ease);
 }
 
-.nav a:hover {
+.nav a:hover,
+.nav a[aria-current="page"] {
   color: var(--header);
 }
 
-@media (max-width: 640px) {
+.nav-backdrop {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: inline-grid;
+    place-items: center;
+    margin-left: auto;
+  }
+
+  /* Keep drawer above the backdrop (backdrop is a sibling outside the header). */
+  body.nav-open .site-header {
+    z-index: 60;
+  }
+
   .nav {
-    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 61;
+    width: min(18.5rem, 86vw);
+    height: 100dvh;
+    margin: 0;
+    padding: 5.5rem 1.5rem 2rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+    background: rgba(14, 15, 17, 0.96);
+    border-left: 1px solid rgba(242, 240, 236, 0.12);
+    box-shadow: -18px 0 40px rgba(0, 0, 0, 0.35);
+    transform: translateX(105%);
+    transition: transform 0.35s var(--ease);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    pointer-events: auto;
+  }
+
+  body.nav-open .nav {
+    transform: translateX(0);
+  }
+
+  .nav a {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 0.2rem;
+    font-family: var(--font-header);
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid rgba(242, 240, 236, 0.08);
+    position: relative;
+    z-index: 1;
+  }
+
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: rgba(8, 9, 11, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s var(--ease);
+  }
+
+  body.nav-open .nav-backdrop {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  body.nav-open {
+    overflow: hidden;
   }
 }
 
@@ -938,7 +1051,7 @@ a.artist-card:hover .artist-photo {
   align-items: center;
   gap: 0.85rem 1rem;
   min-height: 3.85rem;
-  padding: 0.7rem 1.2rem 0.7rem 0.75rem;
+  padding: 0.8rem 1.2rem 0.8rem 0.75rem;
   border: 1px solid rgba(242, 240, 236, 0.22);
   border-radius: 999px;
   background: rgba(20, 22, 26, 0.55);
@@ -1011,6 +1124,15 @@ a.press-bar:hover .press-chevron {
   transition: color 0.25s var(--ease);
 }
 
+.press-artists {
+  font-size: 0.82rem;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .press-chevron {
   display: inline-flex;
   color: var(--ink-soft);
@@ -1060,14 +1182,15 @@ a.press-bar:hover .press-chevron {
 .awards {
   border-top: none;
   background: rgba(14, 15, 17, 0.26);
-  padding-top: clamp(3rem, 8vw, 4.5rem);
+  padding-top: clamp(1.5rem, 4vw, 2.5rem);
 }
 
 .awards-list {
   display: grid;
-  gap: 0;
-  margin-top: 2.5rem;
-  max-width: 42rem;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 0;
+  max-width: var(--max);
 }
 
 .award-item {
@@ -1075,12 +1198,8 @@ a.press-bar:hover .press-chevron {
   grid-template-columns: auto 1fr;
   gap: 1.15rem;
   align-items: start;
-  padding: 1.35rem 0;
+  padding: 1.25rem 0 1.5rem;
   border-bottom: 1px solid var(--line);
-}
-
-.award-item:first-child {
-  border-top: 1px solid var(--line);
 }
 
 .award-mark {
@@ -1094,9 +1213,13 @@ a.press-bar:hover .press-chevron {
 }
 
 .award-mark svg {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.25rem;
+  height: 1.25rem;
   fill: currentColor;
+}
+
+.award-mark svg[fill="none"] {
+  fill: none;
 }
 
 .award-body {
@@ -1125,6 +1248,40 @@ a.press-bar:hover .press-chevron {
   font-size: 0.95rem;
   line-height: 1.4;
   color: var(--ink-muted);
+}
+
+.award-item--featured {
+  grid-template-columns: auto 1fr;
+  gap: 1.15rem 1.15rem;
+}
+
+.award-item--featured .award-photo {
+  grid-column: 1 / -1;
+}
+
+.award-photo {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin-top: 0.25rem;
+  border: 1px solid rgba(242, 240, 236, 0.14);
+  background: #101215;
+}
+
+@media (min-width: 760px) {
+  .awards-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 2rem;
+  }
+
+  .award-item {
+    padding: 0 0 1.5rem;
+  }
+
+  .award-photo {
+    max-width: none;
+  }
 }
 
 .tour {

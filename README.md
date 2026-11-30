@@ -15,7 +15,7 @@ npx serve .
 ## Pages
 
 - `index.html` — portfolio home
-- `awards.html` — awards
+- `recognition.html` — recognition / awards
 
 ## Sections (home)
 
@@ -23,9 +23,8 @@ npx serve .
 - **About** — short bio
 - **Recent Projects** — press-style linked bars (covers + titles)
 - **Collaborated with** — artist carousel with Spotify links and monthly listener counts
-- **Journey** — timeline
-- **Press** — outlet bars with logos
 - **Tour** — 2026 city stops (Houston, Atlanta, LA, Dallas) with expandable photo grids; 2027 coming soon
+- **Press** — outlet bars with logos
 - **Contact** — email and socials
 
 ## Files
