@@ -120,10 +120,12 @@ if ("IntersectionObserver" in window) {
   if (!track || !roles || !viewportEl) return;
 
   const phrases = [
-    "Award Winning Record Producer",
-    "Creative Director",
-    "Artist",
-    "Extraordinary",
+    { text: "Award Winning Record Producer" },
+    { text: "Creative Director" },
+    { text: "2027 Tour details coming", bright: true },
+    { text: "Artist" },
+    { text: "Extraordinary" },
+    { text: "2027 Tour details coming", bright: true },
   ];
 
   const reduceMotion = window.matchMedia(
@@ -132,9 +134,11 @@ if ("IntersectionObserver" in window) {
 
   function buildSegment() {
     const frag = document.createDocumentFragment();
-    phrases.forEach((text) => {
+    phrases.forEach(({ text, bright }) => {
       const item = document.createElement("span");
-      item.className = "hero-roles-item";
+      item.className = bright
+        ? "hero-roles-item hero-roles-item--bright"
+        : "hero-roles-item";
       item.textContent = text;
       frag.appendChild(item);
 
@@ -480,14 +484,26 @@ if ("IntersectionObserver" in window) {
     });
   }
 
+  function galleryHasPhotos(gallery) {
+    return Boolean(
+      gallery.querySelector(".tour-shot:not(.tour-shot--ph), .tour-shot img")
+    );
+  }
+
   function openCity(city) {
+    const gallery = galleries.find((g) => g.dataset.city === city);
+    if (!gallery || !galleryHasPhotos(gallery)) {
+      closeAll();
+      return;
+    }
+
     stops.forEach((stop) => {
       const active = stop.dataset.city === city;
       stop.classList.toggle("is-active", active);
       stop.setAttribute("aria-expanded", active ? "true" : "false");
     });
-    galleries.forEach((gallery) => {
-      gallery.hidden = gallery.dataset.city !== city;
+    galleries.forEach((g) => {
+      g.hidden = g.dataset.city !== city;
     });
   }
 

@@ -451,6 +451,21 @@ body.nav-open .nav-toggle-lines span:nth-child(3) {
   flex: 0 0 auto;
 }
 
+.hero-roles-item--bright {
+  color: var(--ink);
+  animation: roles-flash 1.4s ease-in-out infinite;
+}
+
+@keyframes roles-flash {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.28;
+  }
+}
+
 .hero-main {
   display: flex;
   flex-direction: column;
@@ -1440,26 +1455,7 @@ a.press-bar:hover .press-chevron {
 }
 
 .tour-shot--ph {
-  background:
-    linear-gradient(
-      135deg,
-      rgba(28, 31, 36, 0.95) 0%,
-      rgba(20, 22, 26, 0.7) 55%,
-      rgba(var(--header-rgb), 0.08) 100%
-    );
-  position: relative;
-}
-
-.tour-shot--ph::after {
-  content: "Photo";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
+  display: none;
 }
 
 .tour-soon {
@@ -1644,5 +1640,10 @@ a.press-bar:hover .press-chevron {
     animation: none;
     width: 0;
     opacity: 0;
+  }
+
+  .hero-roles-item--bright {
+    animation: none;
+    opacity: 1;
   }
 }
