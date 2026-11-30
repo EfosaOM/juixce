@@ -1460,7 +1460,10 @@ a.press-bar:hover .press-chevron {
 
 .tour-soon {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.85rem;
+  width: 100%;
+  max-width: 36rem;
   margin-top: 2.75rem;
   padding: 1.15rem 0 0.15rem;
   border-top: 1px solid var(--line);
@@ -1496,7 +1499,7 @@ a.press-bar:hover .press-chevron {
 
 .tour-soon-copy {
   margin: 0;
-  max-width: 38rem;
+  max-width: 28rem;
   font-size: clamp(1rem, 1.6vw, 1.12rem);
   line-height: 1.6;
   color: var(--ink-muted);
