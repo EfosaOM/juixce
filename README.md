@@ -23,7 +23,7 @@ npx serve .
 - **About** — short bio
 - **Recent Projects** — press-style linked bars (covers + titles)
 - **Collaborated with** — artist carousel with Spotify links and monthly listener counts
-- **Tour** — 2026 city stops (Houston, Atlanta, LA, Dallas) with expandable photo grids; 2027 coming soon
+- **Tour Gallery** — 2024 and 2025 photo grids, 2026 auto-advancing carousel, each year with its cities; 2027 coming soon; Other
 - **Press** — outlet bars with logos
 - **Contact** — email and socials
 

@@ -469,52 +469,203 @@ if ("IntersectionObserver" in window) {
   })();
 })();
 
-(function initTourCities() {
-  const stops = Array.from(document.querySelectorAll(".tour-stop[data-city]"));
-  const galleries = Array.from(document.querySelectorAll(".tour-gallery"));
-  if (!stops.length || !galleries.length) return;
+(function initRecognition() {
+  const toggles = Array.from(document.querySelectorAll(".recog-toggle"));
+  if (!toggles.length) return;
 
   function closeAll() {
-    stops.forEach((stop) => {
-      stop.classList.remove("is-active");
-      stop.setAttribute("aria-expanded", "false");
-    });
-    galleries.forEach((gallery) => {
-      gallery.hidden = true;
+    toggles.forEach((toggle) => {
+      toggle.classList.remove("is-active");
+      toggle.setAttribute("aria-expanded", "false");
+      const panel = document.getElementById(toggle.getAttribute("aria-controls"));
+      if (panel) panel.hidden = true;
     });
   }
 
-  function galleryHasPhotos(gallery) {
-    return Boolean(
-      gallery.querySelector(".tour-shot:not(.tour-shot--ph), .tour-shot img")
-    );
-  }
-
-  function openCity(city) {
-    const gallery = galleries.find((g) => g.dataset.city === city);
-    if (!gallery || !galleryHasPhotos(gallery)) {
+  toggles.forEach((toggle) => {
+    toggle.addEventListener("click", () => {
+      const panel = document.getElementById(toggle.getAttribute("aria-controls"));
+      const open = toggle.classList.contains("is-active");
       closeAll();
-      return;
-    }
-
-    stops.forEach((stop) => {
-      const active = stop.dataset.city === city;
-      stop.classList.toggle("is-active", active);
-      stop.setAttribute("aria-expanded", active ? "true" : "false");
-    });
-    galleries.forEach((g) => {
-      g.hidden = g.dataset.city !== city;
-    });
-  }
-
-  stops.forEach((stop) => {
-    stop.addEventListener("click", () => {
-      const city = stop.dataset.city;
-      if (stop.classList.contains("is-active")) {
-        closeAll();
-        return;
-      }
-      openCity(city);
+      if (open || !panel) return;
+      toggle.classList.add("is-active");
+      toggle.setAttribute("aria-expanded", "true");
+      panel.hidden = false;
     });
   });
+
+  document.querySelectorAll(".recog-link[href='#']").forEach((link) => {
+    link.addEventListener("click", (event) => event.preventDefault());
+  });
+})();
+
+(function initTourCities() {
+  const galleries = Array.from(document.querySelectorAll(".tour-gallery"));
+  if (!galleries.length) return;
+
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+  const INTERVAL_MS = 3800;
+
+  function createCarousel(gallery) {
+    const viewport = gallery.querySelector(".tour-carousel-viewport");
+    const track = gallery.querySelector(".tour-carousel-track");
+    if (!viewport || !track) return;
+
+    const dots = document.createElement("div");
+    dots.className = "tour-dots";
+    viewport.insertAdjacentElement("afterend", dots);
+
+    const arrowPath = {
+      prev: "M15.4 4.6 8 12l7.4 7.4 1.4-1.4L10.8 12l6-6z",
+      next: "M8.6 4.6 7.2 6l6 6-6 6 1.4 1.4L16 12z",
+    };
+    function makeArrow(dir) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `tour-arrow tour-arrow--${dir}`;
+      btn.setAttribute("aria-label", dir === "prev" ? "Previous photo" : "Next photo");
+      btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${arrowPath[dir]}"/></svg>`;
+      return btn;
+    }
+    const prevBtn = makeArrow("prev");
+    const nextBtn = makeArrow("next");
+    viewport.insertAdjacentElement("beforebegin", prevBtn);
+    viewport.insertAdjacentElement("beforebegin", nextBtn);
+
+    let lastGo = { index: 0, at: 0 };
+    let timer = null;
+    let paused = false;
+    let targets = [];
+
+    // Slides differ in width (portrait vs landscape), so work from each
+    // slide's real position instead of a fixed step.
+    function computeTargets() {
+      const max = Math.max(0, viewport.scrollWidth - viewport.clientWidth);
+      const trackLeft = track.getBoundingClientRect().left;
+      const list = [];
+      Array.from(track.children).forEach((item) => {
+        const pos = item.getBoundingClientRect().left - trackLeft;
+        const target = Math.min(Math.max(0, Math.round(pos)), Math.round(max));
+        if (!list.length || target - list[list.length - 1] > 2) list.push(target);
+      });
+      return list;
+    }
+
+    function currentIndex() {
+      let best = 0;
+      let bestDist = Infinity;
+      targets.forEach((target, i) => {
+        const dist = Math.abs(target - viewport.scrollLeft);
+        if (dist < bestDist) {
+          bestDist = dist;
+          best = i;
+        }
+      });
+      return best;
+    }
+
+    function updateDots() {
+      const index = currentIndex();
+      Array.from(dots.children).forEach((dot, i) => {
+        const on = i === index;
+        dot.classList.toggle("is-active", on);
+        if (on) dot.setAttribute("aria-current", "true");
+        else dot.removeAttribute("aria-current");
+      });
+      prevBtn.disabled = index <= 0;
+      nextBtn.disabled = index >= targets.length - 1;
+    }
+
+    function goTo(i) {
+      lastGo = { index: i, at: Date.now() };
+      viewport.scrollTo({ left: targets[i], behavior: "smooth" });
+    }
+
+    // Arrows step one slide at a time, even when clicked mid-scroll.
+    function step(delta) {
+      const base = Date.now() - lastGo.at < 700 ? lastGo.index : currentIndex();
+      const i = Math.min(Math.max(base + delta, 0), targets.length - 1);
+      goTo(i);
+      restart();
+    }
+    prevBtn.addEventListener("click", () => step(-1));
+    nextBtn.addEventListener("click", () => step(1));
+
+    function buildDots() {
+      if (!viewport.clientWidth) return;
+      targets = computeTargets();
+      const count = targets.length;
+      dots.hidden = count <= 1;
+      prevBtn.hidden = count <= 1;
+      nextBtn.hidden = count <= 1;
+      dots.classList.toggle("tour-dots--dense", count > 12);
+      if (dots.children.length !== count) {
+        dots.replaceChildren();
+        for (let i = 0; i < count; i += 1) {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "tour-dot";
+          dot.setAttribute("aria-label", `Go to photo ${i + 1} of ${count}`);
+          dot.addEventListener("click", () => {
+            goTo(i);
+            restart();
+          });
+          dots.appendChild(dot);
+        }
+      }
+      updateDots();
+    }
+
+    function advance() {
+      if (paused || document.hidden || targets.length < 2) return;
+      const next = targets.findIndex((target) => target > viewport.scrollLeft + 2);
+      goTo(next === -1 ? 0 : next);
+    }
+
+    function start() {
+      if (reduceMotion || timer) return;
+      timer = window.setInterval(advance, INTERVAL_MS);
+    }
+
+    function stop() {
+      if (timer) window.clearInterval(timer);
+      timer = null;
+    }
+
+    function restart() {
+      if (!timer) return;
+      stop();
+      start();
+    }
+
+    viewport.addEventListener("scroll", updateDots, { passive: true });
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(buildDots).observe(viewport);
+    } else {
+      window.addEventListener("resize", buildDots);
+    }
+
+    // Images load lazily and change the track width, so rebuild as they arrive.
+    track.querySelectorAll("img").forEach((img) => {
+      if (!img.complete) img.addEventListener("load", buildDots, { once: true });
+    });
+
+    gallery.addEventListener("mouseenter", () => (paused = true));
+    gallery.addEventListener("mouseleave", () => (paused = false));
+    gallery.addEventListener("focusin", () => (paused = true));
+    gallery.addEventListener("focusout", () => (paused = false));
+    gallery.addEventListener("touchstart", () => (paused = true), {
+      passive: true,
+    });
+    gallery.addEventListener("touchend", () => {
+      window.setTimeout(() => (paused = false), 2500);
+    });
+
+    buildDots();
+    start();
+  }
+
+  galleries.forEach(createCarousel);
 })();

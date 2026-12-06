@@ -73,7 +73,7 @@
         <a href="index.html#about">About</a>
         <a href="index.html#work">Work</a>
         <a href="index.html#artists">Collaborations</a>
-        <a href="index.html#tour">Tour</a>
+        <a href="index.html#tour">Tour Gallery</a>
         <a href="index.html#press">Press</a>
         <a href="recognition.html" aria-current="page">Recognition</a>
         <a href="index.html#contact">Contact</a>
@@ -90,70 +90,205 @@
 
       <section class="section awards" aria-label="Recognition, awards, and nominations">
         <div class="section-inner">
-          <ul class="awards-list">
-            <li class="award-item award-item--featured reveal">
-              <span class="award-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M8 21h8" />
-                  <path d="M12 17v4" />
-                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z" />
-                  <path d="M17 9a4 4 0 0 0 4-4V4h-4" />
-                  <path d="M7 9a4 4 0 0 1-4-4V4h4" />
-                </svg>
-              </span>
-              <div class="award-body">
-                <span class="award-status">Winner</span>
-                <span class="award-name">Trophy Extra Special Band</span>
-                <span class="award-detail">Season 3</span>
-              </div>
-              <img
-                class="award-photo"
-                src="assets/recognition-trophy.jpg"
-                alt="Trophy Extra Special Band Season 3 winner graphic for Vibe 6"
-                loading="lazy"
-              />
+          <ul class="press-list">
+            <li class="press-item recog-item reveal">
+              <button
+                type="button"
+                class="press-bar recog-toggle"
+                aria-expanded="false"
+                aria-controls="recog-trophy"
+              >
+                <span class="press-logo press-logo--mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 21h8" />
+                    <path d="M12 17v4" />
+                    <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+                    <path d="M17 9a4 4 0 0 0 4-4V4h-4" />
+                    <path d="M7 9a4 4 0 0 1-4-4V4h4" />
+                  </svg>
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Winner</span>
+                  <span class="press-title">Trophy Extra Special Band</span>
+                  <span class="press-artists">Season 3</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </button>
+              <ul class="recog-links" id="recog-trophy" hidden>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="Article">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 3h7l5 5v13H7z" />
+                        <path d="M14 3v5h5" />
+                        <path d="M9 13h6M9 17h4" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Vibe 6 take the season</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="YouTube">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+                        <rect x="3" y="6" width="18" height="12" rx="3" />
+                        <path d="M11 10.2v3.6L14.2 12z" fill="currentColor" stroke="none" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Season 3 highlights</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="award-item award-item--featured reveal delay-1">
-              <span class="award-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.9 7.2 17l.9-5.4L4.2 7.7l5.4-.8L12 2z"
-                  />
-                </svg>
-              </span>
-              <div class="award-body">
-                <span class="award-status">Nominee</span>
-                <span class="award-name">Nigeria Arts & Excellence Awards</span>
-                <span class="award-detail"
-                  >Best Sound Engineer / Producer of the Year</span
-                >
-              </div>
-              <img
-                class="award-photo"
-                src="assets/recognition-naea.jpg"
-                alt="NAEA nomination poster for Juice, Best Sound Engineer / Producer of the Year"
-                loading="lazy"
-              />
+            <li class="press-item recog-item reveal delay-1">
+              <button
+                type="button"
+                class="press-bar recog-toggle"
+                aria-expanded="false"
+                aria-controls="recog-naea"
+              >
+                <span class="press-logo press-logo--mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.9 7.2 17l.9-5.4L4.2 7.7l5.4-.8L12 2z"
+                    />
+                  </svg>
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Nominee</span>
+                  <span class="press-title">Nigeria Arts &amp; Excellence Awards</span>
+                  <span class="press-artists"
+                    >Best Sound Engineer / Producer of the Year</span
+                  >
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </button>
+              <ul class="recog-links" id="recog-naea" hidden>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="Article">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 3h7l5 5v13H7z" />
+                        <path d="M14 3v5h5" />
+                        <path d="M9 13h6M9 17h4" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Producer of the Year nominee</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="YouTube">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+                        <rect x="3" y="6" width="18" height="12" rx="3" />
+                        <path d="M11 10.2v3.6L14.2 12z" fill="currentColor" stroke="none" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Nomination feature</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+              </ul>
             </li>
-            <li class="award-item award-item--featured reveal delay-2">
-              <span class="award-mark" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.9 7.2 17l.9-5.4L4.2 7.7l5.4-.8L12 2z"
-                  />
-                </svg>
-              </span>
-              <div class="award-body">
-                <span class="award-status">Nominee</span>
-                <span class="award-name">The Beatz Awards</span>
-                <span class="award-detail">Afro Dancehall Producer</span>
-              </div>
-              <img
-                class="award-photo"
-                src="assets/recognition-beatz.jpg"
-                alt="The Beatz Awards 2026 nomination poster for Juixce, Afro Dancehall Producer, Time Of Our Lives"
-                loading="lazy"
-              />
+            <li class="press-item recog-item reveal delay-2">
+              <button
+                type="button"
+                class="press-bar recog-toggle"
+                aria-expanded="false"
+                aria-controls="recog-beatz"
+              >
+                <span class="press-logo press-logo--mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.9 7.2 17l.9-5.4L4.2 7.7l5.4-.8L12 2z"
+                    />
+                  </svg>
+                </span>
+                <span class="press-copy">
+                  <span class="press-outlet">Nominee</span>
+                  <span class="press-title">The Beatz Awards</span>
+                  <span class="press-artists">Afro Dancehall Producer</span>
+                </span>
+                <span class="press-chevron" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                  </svg>
+                </span>
+              </button>
+              <ul class="recog-links" id="recog-beatz" hidden>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="Article">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 3h7l5 5v13H7z" />
+                        <path d="M14 3v5h5" />
+                        <path d="M9 13h6M9 17h4" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Afro Dancehall Producer</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="press-bar recog-link" href="#">
+                    <span class="press-logo press-logo--mark" aria-label="YouTube">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+                        <rect x="3" y="6" width="18" height="12" rx="3" />
+                        <path d="M11 10.2v3.6L14.2 12z" fill="currentColor" stroke="none" />
+                      </svg>
+                    </span>
+                    <span class="press-copy">
+                      <span class="press-title">Time Of Our Lives nomination</span>
+                    </span>
+                    <span class="press-chevron" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M9.3 6.3 15 12l-5.7 5.7 1.4 1.4L18 12l-7.3-7.1z" />
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+              </ul>
             </li>
           </ul>
         </div>
