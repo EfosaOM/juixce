@@ -15,7 +15,6 @@ npx serve .
 ## Pages
 
 - `index.html` — portfolio home
-- `recognition.html` — recognition / awards
 
 ## Sections (home)
 
@@ -23,7 +22,8 @@ npx serve .
 - **About** — short bio
 - **Recent Projects** — press-style linked bars (covers + titles)
 - **Collaborated with** — artist carousel with Spotify links and monthly listener counts
-- **Tour Gallery** — 2024 and 2025 photo grids, 2026 auto-advancing carousel, each year with its cities; 2027 coming soon; Other
+- **Tour Gallery** (home) — 2027 coming-soon block with flyer and a bar linking to past tours
+- **`tour-gallery.html`** — past tours: 2024 and 2025 photo grids, 2026 auto-advancing carousel, each year with its cities
 - **Press** — outlet bars with logos
 - **Contact** — email and socials
 

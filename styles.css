@@ -1129,6 +1129,11 @@ a.press-bar:hover .press-chevron {
   text-overflow: ellipsis;
 }
 
+.recog-item .press-outlet {
+  font-size: clamp(0.8rem, 1.5vw, 0.92rem);
+  letter-spacing: 0.1em;
+}
+
 .press-title {
   font-family: var(--font-display);
   font-size: clamp(0.95rem, 2vw, 1.12rem);
@@ -1252,10 +1257,10 @@ button.press-bar {
 
 .recog-links {
   list-style: none;
-  margin: 0.55rem 0 0.15rem;
-  padding: 0 0 0 1.35rem;
+  margin: 0.9rem 0 0.35rem;
+  padding: 0 0 0 1.6rem;
   display: grid;
-  gap: 0.55rem;
+  gap: 1.1rem;
 }
 
 .recog-links[hidden] {
@@ -1263,8 +1268,52 @@ button.press-bar {
 }
 
 .recog-link {
-  min-height: 0;
-  padding: 0.55rem 1rem 0.55rem 0.55rem;
+  position: relative;
+  display: inline-block;
+  padding-left: 1.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2.1vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: rgba(var(--header-rgb), 0.55);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  transition:
+    color 0.25s var(--ease),
+    text-decoration-color 0.25s var(--ease);
+}
+
+.recog-link::before {
+  content: "\2605";
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  color: var(--header);
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+
+.recog-link::after {
+  content: "\2197";
+  display: inline-block;
+  margin-left: 0.4em;
+  color: var(--header);
+  font-size: 0.85em;
+  transition: transform 0.25s var(--ease);
+}
+
+
+.recog-link:hover,
+.recog-link:focus-visible {
+  color: var(--header);
+  text-decoration-color: var(--header);
+}
+
+.recog-link:hover::after,
+.recog-link:focus-visible::after {
+  transform: translate(2px, -2px);
 }
 
 .tour {
@@ -1625,6 +1674,33 @@ button.press-bar {
   margin-top: 0.6rem;
   border-radius: 0.65rem;
   border: 1px solid rgba(242, 240, 236, 0.12);
+}
+
+.tour-past {
+  margin-top: 1.1rem;
+}
+
+.tour-past .press-title {
+  animation: roles-flash 1.4s ease-in-out infinite;
+}
+
+.tour-past:hover .press-title {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-past .press-title {
+    animation: none;
+  }
+}
+
+.awards-page .tour {
+  border-top: none;
+  padding-top: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.awards-page .tour .tour-block:first-child {
+  margin-top: 0;
 }
 
 .tour-other {
