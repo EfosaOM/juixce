@@ -1255,6 +1255,17 @@ button.press-bar {
   transform: rotate(90deg);
 }
 
+.recog-toggle:hover {
+  border-color: rgba(var(--header-rgb), 0.55);
+  background: rgba(28, 31, 36, 0.72);
+  transform: translateY(-1px);
+}
+
+.recog-toggle:hover .press-title,
+.recog-toggle:hover .press-chevron {
+  color: var(--header);
+}
+
 .recog-links {
   list-style: none;
   margin: 0.9rem 0 0.35rem;
@@ -1296,25 +1307,16 @@ button.press-bar {
   line-height: 1.4;
 }
 
-.recog-link::after {
-  content: "\2197";
-  display: inline-block;
-  margin-left: 0.4em;
-  color: var(--header);
-  font-size: 0.85em;
-  transition: transform 0.25s var(--ease);
-}
-
-
 .recog-link:hover,
 .recog-link:focus-visible {
   color: var(--header);
   text-decoration-color: var(--header);
+  text-decoration-thickness: 2px;
 }
 
-.recog-link:hover::after,
-.recog-link:focus-visible::after {
-  transform: translate(2px, -2px);
+.recog-link:hover::before,
+.recog-link:focus-visible::before {
+  opacity: 1;
 }
 
 .tour {
